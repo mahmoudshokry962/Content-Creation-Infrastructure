@@ -1,0 +1,43 @@
+# ===== مفاتيح وأسرار: ممنوع ترفع أبدًا =====
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*token*
+*secret*
+credentials.json
+config.local.*
+
+# ===== ملفات النظام والمحرر =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ===== بايثون =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ===== موديلات ثقيلة: تتحمّل محليًا مش تترفع =====
+models/
+*.onnx
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+
+# ===== مخرجات التشغيل =====
+outputs/
+output/
+renders/
+stems/
+temp/
+tmp/
+*.log
