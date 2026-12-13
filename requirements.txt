@@ -1,0 +1,14 @@
+# مكتبات بايثون — كلها مفتوحة المصدر ومجانية
+# الصوت
+faster-whisper>=1.0.0
+openai-whisper
+noisereduce
+demucs
+pydub
+# الصور
+pillow
+rembg[cpu]
+opencv-python
+# الفيديو
+moviepy==1.0.3
+numpy
